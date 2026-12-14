@@ -3,11 +3,11 @@ local version = '2.1.0-stable';
 local go = '1.27.4';
 local nginx = '1.30.7';
 local python = '3.12-slim-bookworm';
-local platform = '26.10.02';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.59.1-jammy';
 local store_publisher = 'stable-369';
-local distros = ['bookworm', 'buster'];
-local distro_default = 'bookworm';
+local distros = ['trixie', 'bookworm'];
+local distro_default = 'trixie';
 local snapd_hold = "mkdir -p /etc/systemd/system/snapd.service.d && printf '[Service]\\nExecStartPost=/bin/sh -c \"/usr/bin/snap set system refresh.hold=2099-01-01T00:00:00Z\"\\n' > /etc/systemd/system/snapd.service.d/disable-refresh.conf && exec /sbin/init";
 
 local platform_image(distro) =
